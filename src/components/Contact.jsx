@@ -1,76 +1,85 @@
+import { FaGithub, FaLinkedinIn } from "react-icons/fa"
+import { HiOutlineMail } from "react-icons/hi"
+import Reveal from "./Reveal"
+
 function Contact() {
   return (
     <section id="contacto" className="contact">
       <div className="section-container">
 
-        <p className="section-label">
-          06 — CONTACTO
-        </p>
+        <Reveal>
 
-        <div className="contact-content">
+          <p className="section-label">
+            05 — CONTACTO
+          </p>
 
-          <div className="contact-title">
-            <h2>
-              ¿Hablamos de
-              <br />
-              <span>tecnología?</span>
-            </h2>
-          </div>
+          <div className="contact-content">
 
-          <div className="contact-info">
+            <div className="contact-title">
+              <h2>
+                ¿Hablamos de
+                <br />
+                <span>tecnología?</span>
+              </h2>
+            </div>
 
-            <p>
-              Interesado en oportunidades relacionadas con
-              ciberseguridad, Cloud Security, infraestructura
-              y automatización.
-            </p>
+            <div className="contact-info">
 
-            <div className="contact-links">
+              <p>
+                Interesado en oportunidades relacionadas con
+                ciberseguridad, Cloud Security, infraestructura
+                y automatización.
+              </p>
 
-              <a
-                href="mailto:danielfernandezbares@gmail.com"
-                className="contact-primary"
-              >
-                Enviar email ↗
-              </a>
+              <div className="contact-socials">
 
-              <a
-                href="https://www.linkedin.com/in/daniel-fernández-0b1965253"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LinkedIn ↗
-              </a>
+                <a
+                  href="mailto:danielfernandezbares@gmail.com"
+                  className="social-card social-card-wide"
+                >
+                  <HiOutlineMail className="social-icon" />
+                  <span>Correo electrónico</span>
+                </a>
 
-              <a
-                href="https://github.com/Dani-cloud274"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                GitHub ↗
-              </a>
+                <a
+                  href="https://www.linkedin.com/in/daniel-fernández-0b1965253"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-card"
+                >
+                  <FaLinkedinIn className="social-icon" />
+                  <span>LinkedIn</span>
+                </a>
+
+                <a
+                  href="https://github.com/Dani-cloud274"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-card"
+                >
+                  <FaGithub className="social-icon" />
+                  <span>GitHub</span>
+                </a>
+
+              </div>
 
             </div>
 
           </div>
 
-        </div>
+          <div className="contact-footer">
+            <p>
+              © 2026 Daniel Fernández
+              <span> · </span>
+              Cloud Security
+              <span> · </span>
+              Cybersecurity
+              <span> · </span>
+              Built with React
+            </p>
+          </div>
 
-        <div className="contact-footer">
-
-          <span>
-            Daniel Fernández
-          </span>
-
-          <span>
-            Cybersecurity · Cloud Security · SOC
-          </span>
-
-          <span>
-            © 2026
-          </span>
-
-        </div>
+        </Reveal>
 
       </div>
     </section>

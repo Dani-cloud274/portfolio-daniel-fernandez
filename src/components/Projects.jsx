@@ -1,3 +1,5 @@
+import Reveal from "./Reveal"
+
 function Projects() {
   const projects = [
     {
@@ -23,82 +25,86 @@ function Projects() {
     <section id="proyectos" className="projects">
       <div className="section-container">
 
-        <p className="section-label">
-          05 — PROYECTOS
-        </p>
-
-        <div className="projects-header">
-
-          <h2>
-            Proyectos que
-            <br />
-            <span>demuestran lo aprendido.</span>
-          </h2>
-
-          <p>
-            Laboratorios y proyectos técnicos documentados,
-            orientados a cloud, seguridad, automatización y
-            operaciones SOC.
+        <Reveal>
+          <p className="section-label">
+            04 — PROYECTOS
           </p>
 
-        </div>
+          <div className="projects-header">
+
+            <h2>
+              Proyectos que
+              <br />
+              <span>demuestran lo aprendido.</span>
+            </h2>
+
+            <p>
+              Laboratorios y proyectos técnicos documentados,
+              orientados a cloud, seguridad, automatización y
+              operaciones SOC.
+            </p>
+
+          </div>
+        </Reveal>
+
 
         <div className="projects-grid">
 
           {projects.map((project) => (
 
-            <article
-              className="project-card"
-              key={project.title}
-            >
+            <Reveal key={project.title}>
 
-              <div className="project-card-top">
+              <article className="project-card">
 
-                <span className="project-number">
-                  {project.id}
-                </span>
+                <div className="project-card-top">
 
-                <span className="project-status">
-                  {project.status}
-                </span>
-
-              </div>
-
-              <span className="project-category">
-                {project.category}
-              </span>
-
-              <h3>
-                {project.title}
-              </h3>
-
-              <p>
-                {project.description}
-              </p>
-
-              <div className="project-tags">
-
-                {project.technologies.map((technology) => (
-                  <span key={technology}>
-                    {technology}
+                  <span className="project-number">
+                    {project.id}
                   </span>
-                ))}
 
-              </div>
+                  <span className="project-status">
+                    {project.status}
+                  </span>
 
-              <div className="project-actions">
+                </div>
 
-                <a href={project.caseStudy}>
-                  Ver Case Study →
-                </a>
+                <span className="project-category">
+                  {project.category}
+                </span>
 
-                <a href={project.github}>
-                  GitHub ↗
-                </a>
+                <h3>
+                  {project.title}
+                </h3>
 
-              </div>
+                <p>
+                  {project.description}
+                </p>
 
-            </article>
+                <div className="project-tags">
+
+                  {project.technologies.map((technology) => (
+                    <span key={technology}>
+                      {technology}
+                    </span>
+                  ))}
+
+                </div>
+
+                <div className="project-actions">
+
+                  <a href={project.caseStudy}>
+                    Ver Case Study →
+                  </a>
+
+                  <a href={project.github}>
+                    GitHub ↗
+                  </a>
+
+                </div>
+
+              </article>
+
+            </Reveal>
 
           ))}
 

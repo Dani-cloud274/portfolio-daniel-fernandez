@@ -1,3 +1,5 @@
+import Reveal from "./Reveal"
+
 function Certifications() {
 
   const certifications = [
@@ -36,174 +38,178 @@ function Certifications() {
 
       <div className="section-container">
 
-        {/* CABECERA DE LA SECCIÓN */}
+        <Reveal>
 
-        <p className="section-label">
-          04 — CERTIFICACIONES & LABS
-        </p>
+          {/* CABECERA DE LA SECCIÓN */}
 
-        <div className="certifications-header">
-
-          <h2>
-            Formación respaldada
-            <br />
-            <span>por práctica.</span>
-          </h2>
-
-          <p>
-            Certificaciones técnicas y formación especializada.
-            Los conocimientos adquiridos se complementarán con
-            laboratorios y proyectos prácticos documentados.
+          <p className="section-label">
+            03 — CERTIFICACIONES & LABS
           </p>
 
-        </div>
+          <div className="certifications-header">
+
+            <h2>
+              Formación respaldada
+              <br />
+              <span>por práctica.</span>
+            </h2>
+
+            <p>
+              Certificaciones técnicas y formación especializada.
+              Los conocimientos adquiridos se complementarán con
+              laboratorios y proyectos prácticos documentados.
+            </p>
+
+          </div>
 
 
-        {/* LISTADO DE CERTIFICACIONES */}
+          {/* LISTADO DE CERTIFICACIONES */}
 
-        <div className="certifications-list">
+          <div className="certifications-list">
 
-          {certifications.map((certification) => (
+            {certifications.map((certification) => (
 
-            <article
-              className="certification-card"
-              key={certification.title}
-            >
+              <article
+                className="certification-card"
+                key={certification.title}
+              >
 
-              {/* NÚMERO + ESTADO */}
+                {/* NÚMERO + ESTADO */}
 
-              <div className="certification-top">
+                <div className="certification-top">
 
-                <span className="certification-number">
-                  {certification.id}
-                </span>
-
-                <span className="certification-status">
-                  {certification.status}
-                </span>
-
-              </div>
-
-
-              <div className="certification-main">
-
-                {/* INFORMACIÓN DE LA CERTIFICACIÓN */}
-
-                <div className="certification-info">
-
-                  <span className="certification-provider">
-                    {certification.provider}
+                  <span className="certification-number">
+                    {certification.id}
                   </span>
 
-                  <h3>
-                    {certification.code}
-                  </h3>
-
-                  <h4>
-                    {certification.title}
-                  </h4>
-
-                  <p>
-                    {certification.description}
-                  </p>
-
-
-                  {/* FECHAS */}
-
-                  <div className="certification-dates">
-
-                    <span>
-                      Emitida:
-                      <strong>
-                        {certification.issued}
-                      </strong>
-                    </span>
-
-                    <span>
-                      Expira:
-                      <strong>
-                        {certification.expires}
-                      </strong>
-                    </span>
-
-                  </div>
-
-
-                  {/* TECNOLOGÍAS / CONOCIMIENTOS */}
-
-                  <div className="certification-tags">
-
-                    {certification.skills.map((skill) => (
-
-                      <span key={skill}>
-                        {skill}
-                      </span>
-
-                    ))}
-
-                  </div>
-
-
-                  {/* VERIFICACIÓN OFICIAL */}
-
-                  <a
-                    href={certification.credentialUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="credential-link"
-                  >
-                    Ver credencial ↗
-                  </a>
+                  <span className="certification-status">
+                    {certification.status}
+                  </span>
 
                 </div>
 
 
-                {/* PROYECTO ASOCIADO */}
+                <div className="certification-main">
 
-                <div className="certification-project">
+                  {/* INFORMACIÓN DE LA CERTIFICACIÓN */}
 
-                  <span className="project-label">
-                    PROYECTO ASOCIADO
-                  </span>
+                  <div className="certification-info">
 
-                  {certification.project ? (
+                    <span className="certification-provider">
+                      {certification.provider}
+                    </span>
 
-                    <>
-                      <h3>
-                        {certification.project.title}
-                      </h3>
+                    <h3>
+                      {certification.code}
+                    </h3>
 
-                      <p>
-                        {certification.project.description}
-                      </p>
-                    </>
+                    <h4>
+                      {certification.title}
+                    </h4>
 
-                  ) : (
+                    <p>
+                      {certification.description}
+                    </p>
 
-                    <div className="project-empty">
 
-                      <h3>
-                        Próximamente.
-                      </h3>
+                    {/* FECHAS */}
 
-                      <p>
-                        Esta certificación todavía no tiene un
-                        laboratorio documentado asociado.
-                      </p>
+                    <div className="certification-dates">
+
+                      <span>
+                        Emitida:
+                        <strong>
+                          {certification.issued}
+                        </strong>
+                      </span>
+
+                      <span>
+                        Expira:
+                        <strong>
+                          {certification.expires}
+                        </strong>
+                      </span>
 
                     </div>
 
-                  )}
+
+                    {/* TECNOLOGÍAS / CONOCIMIENTOS */}
+
+                    <div className="certification-tags">
+
+                      {certification.skills.map((skill) => (
+
+                        <span key={skill}>
+                          {skill}
+                        </span>
+
+                      ))}
+
+                    </div>
+
+
+                    {/* VERIFICACIÓN OFICIAL */}
+
+                    <a
+                      href={certification.credentialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="credential-link"
+                    >
+                      Ver credencial ↗
+                    </a>
+
+                  </div>
+
+
+                  {/* PROYECTO ASOCIADO */}
+
+                  <div className="certification-project">
+
+                    <span className="project-label">
+                      PROYECTO ASOCIADO
+                    </span>
+
+                    {certification.project ? (
+
+                      <>
+                        <h3>
+                          {certification.project.title}
+                        </h3>
+
+                        <p>
+                          {certification.project.description}
+                        </p>
+                      </>
+
+                    ) : (
+
+                      <div className="project-empty">
+
+                        <h3>
+                          Próximamente.
+                        </h3>
+
+                        <p>
+                          Esta certificación todavía no tiene un
+                          laboratorio documentado asociado.
+                        </p>
+
+                      </div>
+
+                    )}
+
+                  </div>
 
                 </div>
 
-              </div>
+              </article>
 
-            </article>
+            ))}
 
-          ))}
+          </div>
 
-        </div>
+        </Reveal>
 
       </div>
 

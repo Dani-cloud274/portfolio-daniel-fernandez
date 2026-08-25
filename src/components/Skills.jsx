@@ -1,3 +1,5 @@
+import Reveal from "./Reveal"
+
 function Skills() {
 
   const skillGroups = [
@@ -61,58 +63,62 @@ function Skills() {
 
       <div className="section-container">
 
-        <p className="section-label">
-          03 — STACK TÉCNICO
-        </p>
+        <Reveal>
 
-        <div className="skills-header">
-
-          <h2>
-            Tecnologías que
-            <br />
-            <span>utilizo.</span>
-          </h2>
-
-          <p>
-            Herramientas y tecnologías con las que he trabajado
-            en sistemas, operaciones de seguridad, cloud y
-            automatización.
+          <p className="section-label">
+            02 — STACK TÉCNICO
           </p>
 
-        </div>
+          <div className="skills-header">
 
-        <div className="skills-grid">
+            <h2>
+              Tecnologías que
+              <br />
+              <span>utilizo.</span>
+            </h2>
 
-          {skillGroups.map((group) => (
+            <p>
+              Herramientas y tecnologías con las que he trabajado
+              en sistemas, operaciones de seguridad, cloud y
+              automatización.
+            </p>
 
-            <article
-              className="skill-card"
-              key={group.title}
-            >
+          </div>
 
-              <span className="skill-number">
-                {group.number}
-              </span>
+          <div className="skills-grid">
 
-              <h3>
-                {group.title}
-              </h3>
+            {skillGroups.map((group) => (
 
-              <div className="skill-tags">
+              <article
+                className="skill-card"
+                key={group.title}
+              >
 
-                {group.skills.map((skill) => (
-                  <span key={skill}>
-                    {skill}
-                  </span>
-                ))}
+                <span className="skill-number">
+                  {group.number}
+                </span>
 
-              </div>
+                <h3>
+                  {group.title}
+                </h3>
 
-            </article>
+                <div className="skill-tags">
 
-          ))}
+                  {group.skills.map((skill) => (
+                    <span key={skill}>
+                      {skill}
+                    </span>
+                  ))}
 
-        </div>
+                </div>
+
+              </article>
+
+            ))}
+
+          </div>
+
+        </Reveal>
 
       </div>
 
