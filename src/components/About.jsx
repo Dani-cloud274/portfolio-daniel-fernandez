@@ -4,66 +4,71 @@ function About() {
   return (
     <section id="sobre-mi" className="about">
       <div className="section-container">
-
         <Reveal>
-          <p className="section-label">01 — SOBRE MÍ</p>
+          <p className="section-label">
+            01 — SOBRE MÍ
+          </p>
 
           <div className="about-grid">
-
             <div className="about-title">
               <h2>
-                Tecnología,
+                Sistemas, identidad
+                <br /> y
+                <span> seguridad.</span>
                 <br />
-                seguridad y
-                <br />
-                <span>aprendizaje continuo.</span>
               </h2>
             </div>
 
             <div className="about-content">
-
               <p>
-                Profesional IT con experiencia en soporte técnico N1/N2 y
-                operaciones de ciberseguridad, trabajando con entornos
-                Microsoft, Active Directory, Citrix y herramientas de seguridad.
+                 Mi perfil combina formación en administración de
+                 sistemas y desarrollo de aplicaciones con 
+                 experiencia en entornos corporativos Microsoft. 
+                 Trabajar con identidades, permisos y accesos me ha
+                 llevado a interesarme por la seguridad desde su 
+                 base: cómo se configura la infraestructura, quién
+                 puede acceder a ella y cómo se protege la información.
               </p>
 
               <p>
-                Mi experiencia en SOC me ha permitido trabajar con tecnologías
-                SIEM, XDR, EDR y NDR, participando en el análisis y gestión
-                de eventos de seguridad.
+                Durante mis prácticas como analista SOC N1,
+                amplié esa visión hacia la seguridad defensiva.
+                Participé en la monitorización y el análisis de
+                alertas mediante herramientas SIEM y de protección
+                de endpoints, revisando registros y evidencias
+                para identificar actividad sospechosa y escalar
+                los casos que requerían una investigación adicional.
               </p>
 
               <p>
-                Actualmente estoy orientando mi desarrollo profesional hacia
-                Cloud Security, profundizando en Azure, administración de
-                infraestructura cloud y seguridad de entornos Microsoft.
+                Mi objetivo es conectar esta experiencia con la
+                seguridad de entornos cloud, profundizando en
+                infraestructura, identidades y control de accesos.
+                Me interesa comprender cómo funcionan los sistemas,
+                dónde pueden fallar y cómo protegerlos. En este
+                portfolio documento mi aprendizaje, su aplicación
+                práctica y las decisiones detrás de cada proyecto.
               </p>
 
               <div className="about-stats">
-
                 <div>
-                  <strong>3+</strong>
-                  <span>Años en IT</span>
+                  <strong>4+</strong>
+                  <span>Años de experiencia en IT</span>
                 </div>
 
                 <div>
-                  <strong>SOC</strong>
-                  <span>Experiencia real</span>
+                  <strong>SOC </strong>
+                  <span>Monitorización y análisis</span>
                 </div>
 
                 <div>
                   <strong>Cloud</strong>
-                  <span>Próximo objetivo</span>
+                  <span>Orientación a Cloud Security</span>
                 </div>
-
               </div>
-
             </div>
-
           </div>
         </Reveal>
-
       </div>
     </section>
   )

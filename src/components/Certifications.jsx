@@ -1,21 +1,18 @@
 import Reveal from "./Reveal"
 
 function Certifications() {
-
   const certifications = [
     {
       id: "01",
       provider: "Oracle",
       code: "OCI Foundations",
-      title: "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+      title:
+        "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
       status: "CERTIFICADA",
-
       issued: "18 Oct 2025",
       expires: "18 Oct 2027",
-
       description:
-        "Certificación foundational de Oracle Cloud Infrastructure orientada a los conceptos fundamentales de cloud y a los principales servicios de OCI.",
-
+        "Certificación de fundamentos de Oracle Cloud Infrastructure: conceptos de cloud, servicios principales, identidad y seguridad.",
       skills: [
         "OCI",
         "Cloud Computing",
@@ -25,59 +22,44 @@ function Certifications() {
         "IAM",
         "Security"
       ],
-
       credentialUrl:
-        "https://catalog-education.oracle.com/ords/certview/sharebadge?id=908EBDD1C1BA35979B11EC0B3350EFFD00C22B2DF218161E57048B346B6A7C0D",
-
-      project: null
+        "https://catalog-education.oracle.com/ords/certview/sharebadge?id=908EBDD1C1BA35979B11EC0B3350EFFD00C22B2DF218161E57048B346B6A7C0D"
     }
   ]
 
   return (
-    <section id="certificaciones" className="certifications">
-
+    <section
+      id="certificaciones"
+      className="certifications"
+      aria-labelledby="certifications-title"
+    >
       <div className="section-container">
-
         <Reveal>
-
-          {/* CABECERA DE LA SECCIÓN */}
-
           <p className="section-label">
-            03 — CERTIFICACIONES & LABS
+            03 — CERTIFICACIONES
           </p>
 
           <div className="certifications-header">
-
-            <h2>
-              Formación respaldada
+            <h2 id="certifications-title">
+              Formación y
               <br />
-              <span>por práctica.</span>
+              <span>certificaciones.</span>
             </h2>
 
             <p>
-              Certificaciones técnicas y formación especializada.
-              Los conocimientos adquiridos se complementarán con
-              laboratorios y proyectos prácticos documentados.
+              Certificaciones obtenidas en mi desarrollo profesional
+              hacia Cloud Security. Cada credencial incluye un enlace
+              oficial de verificación.
             </p>
-
           </div>
 
-
-          {/* LISTADO DE CERTIFICACIONES */}
-
           <div className="certifications-list">
-
             {certifications.map((certification) => (
-
               <article
                 className="certification-card"
-                key={certification.title}
+                key={certification.id}
               >
-
-                {/* NÚMERO + ESTADO */}
-
                 <div className="certification-top">
-
                   <span className="certification-number">
                     {certification.id}
                   </span>
@@ -85,134 +67,52 @@ function Certifications() {
                   <span className="certification-status">
                     {certification.status}
                   </span>
-
                 </div>
 
+                <div className="certification-info">
+                  <span className="certification-provider">
+                    {certification.provider}
+                  </span>
 
-                <div className="certification-main">
+                  <h3>{certification.code}</h3>
 
-                  {/* INFORMACIÓN DE LA CERTIFICACIÓN */}
+                  <h4>{certification.title}</h4>
 
-                  <div className="certification-info">
+                  <p>{certification.description}</p>
 
-                    <span className="certification-provider">
-                      {certification.provider}
+                  <div className="certification-dates">
+                    <span>
+                      Emitida:{" "}
+                      <strong>{certification.issued}</strong>
                     </span>
 
-                    <h3>
-                      {certification.code}
-                    </h3>
-
-                    <h4>
-                      {certification.title}
-                    </h4>
-
-                    <p>
-                      {certification.description}
-                    </p>
-
-
-                    {/* FECHAS */}
-
-                    <div className="certification-dates">
-
-                      <span>
-                        Emitida:
-                        <strong>
-                          {certification.issued}
-                        </strong>
-                      </span>
-
-                      <span>
-                        Expira:
-                        <strong>
-                          {certification.expires}
-                        </strong>
-                      </span>
-
-                    </div>
-
-
-                    {/* TECNOLOGÍAS / CONOCIMIENTOS */}
-
-                    <div className="certification-tags">
-
-                      {certification.skills.map((skill) => (
-
-                        <span key={skill}>
-                          {skill}
-                        </span>
-
-                      ))}
-
-                    </div>
-
-
-                    {/* VERIFICACIÓN OFICIAL */}
-
-                    <a
-                      href={certification.credentialUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="credential-link"
-                    >
-                      Ver credencial ↗
-                    </a>
-
-                  </div>
-
-
-                  {/* PROYECTO ASOCIADO */}
-
-                  <div className="certification-project">
-
-                    <span className="project-label">
-                      PROYECTO ASOCIADO
+                    <span>
+                      Expira:{" "}
+                      <strong>{certification.expires}</strong>
                     </span>
-
-                    {certification.project ? (
-
-                      <>
-                        <h3>
-                          {certification.project.title}
-                        </h3>
-
-                        <p>
-                          {certification.project.description}
-                        </p>
-                      </>
-
-                    ) : (
-
-                      <div className="project-empty">
-
-                        <h3>
-                          Próximamente.
-                        </h3>
-
-                        <p>
-                          Esta certificación todavía no tiene un
-                          laboratorio documentado asociado.
-                        </p>
-
-                      </div>
-
-                    )}
-
                   </div>
 
+                  <div className="certification-tags">
+                    {certification.skills.map((skill) => (
+                      <span key={skill}>{skill}</span>
+                    ))}
+                  </div>
+
+                  <a
+                    href={certification.credentialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="credential-link"
+                    aria-label={`Ver credencial de ${certification.code} en Oracle (abre en otra pestaña)`}
+                  >
+                    Ver credencial ↗
+                  </a>
                 </div>
-
               </article>
-
             ))}
-
           </div>
-
         </Reveal>
-
       </div>
-
     </section>
   )
 }

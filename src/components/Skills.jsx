@@ -1,16 +1,17 @@
 import Reveal from "./Reveal"
 
 function Skills() {
-
   const skillGroups = [
     {
       number: "01",
       title: "Cloud & Identity",
       skills: [
-        "Azure",
-        "Entra ID",
+        "Microsoft Azure",
+        "Oracle Cloud Infrastructure",
+        "Microsoft Entra ID",
         "Active Directory",
         "Microsoft 365",
+        "Exchange Online",
         "IAM",
         "MFA"
       ]
@@ -20,14 +21,16 @@ function Skills() {
       number: "02",
       title: "Security Operations",
       skills: [
-        "SIEM",
+        "Stellar Cyber",
         "Splunk",
         "QRadar",
+        "Microsoft Defender for Endpoint",
         "XDR",
         "EDR",
-        "NDR",
-        "Tenable",
-        "TheHive"
+        "Mimecast",
+        "Wazuh",
+        "nftables",
+
       ]
     },
 
@@ -35,12 +38,14 @@ function Skills() {
       number: "03",
       title: "Systems & Infrastructure",
       skills: [
-        "Windows",
+        "Windows / Windows Server",
         "Linux",
         "Citrix",
-        "Networking",
-        "PowerShell",
-        "Git"
+        "Hyper-V / VirtualBox",
+        "Microsoft Intune",
+        "Docker / Docker Compose",
+        "Redes TCP/IP",
+
       ]
     },
 
@@ -48,80 +53,62 @@ function Skills() {
       number: "04",
       title: "Automation & Development",
       skills: [
+        "PowerShell",
         "Python",
         "JavaScript",
-        "REST APIs",
-        "JSON",
+        "React / Vite",
         "n8n",
-        "GitHub"
+        "Git / GitHub",
+        "MariaDB / SQL",
+        "REST APIs / JSON",
+        "MCP"
       ]
     }
   ]
 
   return (
     <section id="skills" className="skills">
-
       <div className="section-container">
-
         <Reveal>
-
           <p className="section-label">
             02 — STACK TÉCNICO
           </p>
 
           <div className="skills-header">
-
             <h2>
-              Tecnologías que
+              Tecnologías y
               <br />
-              <span>utilizo.</span>
+              <span>herramientas.</span>
             </h2>
 
             <p>
-              Herramientas y tecnologías con las que he trabajado
-              en sistemas, operaciones de seguridad, cloud y
-              automatización.
+              Herramientas y plataformas presentes en mi experiencia
+              profesional, formación y proyectos en sistemas, ciberseguridad, cloud y automatización.
             </p>
-
           </div>
 
           <div className="skills-grid">
-
             {skillGroups.map((group) => (
-
               <article
                 className="skill-card"
-                key={group.title}
+                key={group.number}
               >
-
                 <span className="skill-number">
                   {group.number}
                 </span>
 
-                <h3>
-                  {group.title}
-                </h3>
+                <h3>{group.title}</h3>
 
                 <div className="skill-tags">
-
                   {group.skills.map((skill) => (
-                    <span key={skill}>
-                      {skill}
-                    </span>
+                    <span key={skill}>{skill}</span>
                   ))}
-
                 </div>
-
               </article>
-
             ))}
-
           </div>
-
         </Reveal>
-
       </div>
-
     </section>
   )
 }

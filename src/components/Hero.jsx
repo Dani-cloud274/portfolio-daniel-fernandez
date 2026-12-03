@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react"
 
 function Hero() {
-  const roles = [
-    "Cloud Security",
-    "Cybersecurity",
-    "SOC Operations",
-    "Cloud Infrastructure"
-  ]
+const roles = [
+  "Cloud Security",
+  "SOC Operations",
+  "Identity & Access Management",
+  "Cloud Infrastructure"
+]
 
   const [currentRole, setCurrentRole] = useState(0)
 
@@ -40,7 +40,7 @@ function Hero() {
           </h1>
 
           <h2>
-            IT Support Specialist · Junior SOC Analyst
+            IT Support Specialist · Cybersecurity
           </h2>
 
           <div className="hero-rotating">
@@ -59,8 +59,8 @@ function Hero() {
           </div>
 
           <p className="hero-description">
-            Profesional IT especializado en soporte, ciberseguridad y entornos
-            Microsoft, actualmente orientando mi carrera hacia Cloud Security.
+            Profesional IT con experiencia en soporte, entornos Microsoft y análisis de alertas en SOC. 
+            Oriento mi desarrollo hacia Cloud Security, con especial interés en la gestión de identidades y la seguridad de infraestructuras cloud.
           </p>
 
           <div className="hero-buttons">

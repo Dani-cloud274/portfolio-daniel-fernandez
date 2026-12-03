@@ -9,8 +9,8 @@ function Navbar() {
       <div className="navbar-links">
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#skills">Skills</a>
-        <a href="#certificaciones">Certificaciones & Labs</a>
-        <a href="#proyectos">Proyectos</a>
+        <a href="#certificaciones">Certificaciones</a>
+        <a href="#proyectos">Proyectos & Labs</a>
         <a href="#contacto">Contacto</a>
       </div>
 
