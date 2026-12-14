@@ -21,6 +21,24 @@ function Projects() {
       github: "https://github.com/Dani-cloud274/SOC-LAB",
       caseStudy:
         "https://github.com/Dani-cloud274/SOC-LAB/blob/main/docs/SOC_Lab_Instalacion_y_Seguimiento.pdf"
+    },
+    {
+      id: "02",
+      status: "COMPLETADO",
+      category: "Ciberseguridad · Criptografía aplicada",
+      title: "HSM-LAB: Firma digital y verificación",
+      description:
+        "Firma de un archivo en Debian con una clave RSA de 2048 bits generada en SoftHSM mediante PKCS#11. Desde Windows, un script de PowerShell usa OpenSSL para validar la firma del original y comprobar que la verificación falla si se modifica el archivo.",
+      technologies: [
+        "SoftHSM v2",
+        "PKCS#11",
+        "OpenSSL",
+        "PowerShell",
+        "Debian"
+      ],
+      github: "https://github.com/Dani-cloud274/HSM-LAB",
+      caseStudy:
+        "https://github.com/Dani-cloud274/HSM-LAB/blob/main/docs/HSM-LAB-Memoria-Tecnica.pdf"
     }
   ]
 
